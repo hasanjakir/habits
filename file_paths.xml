@@ -1,0 +1,6 @@
+<!-- app/src/main/res/xml/file_paths.xml -->
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="csv_export" path="." />
+    <files-path name="db_backup"  path="backup/" />
+</paths>

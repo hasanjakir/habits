@@ -1,0 +1,36 @@
+<!-- app/src/main/res/values/strings.xml -->
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="today">Today</string>
+    <string name="weekly">Week</string>
+    <string name="analytics">Analytics</string>
+    <string name="templates">Templates</string>
+    <string name="settings">Settings</string>
+    <string name="report">Report</string>
+    <string name="habits_done">%1$d Done · %2$d Left</string>
+    <string name="todays_progress">Today\'s Progress</string>
+    <string name="daily_reminders">Daily Reminders</string>
+    <string name="reminders_subtitle">Get notified to complete your habits</string>
+    <string name="add_habit">Add Habit</string>
+    <string name="add_task">Add Task</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="day_streak">%1$d day streak</string>
+    <string name="completion_rate">%1$.0f%%</string>
+    <string name="total_done">Total Done</string>
+    <string name="best_day">Best Day</string>
+    <string name="best_streak">Best Streak</string>
+    <string name="met">Met</string>
+    <string name="week">Week</string>
+    <string name="month">Month</string>
+    <string name="year">Year</string>
+    <string name="no_habits_yet">No habits yet</string>
+    <string name="create_template_hint">Create a weekly habit template to start tracking your progress.</string>
+    <string name="notification_channel_name">Daily Reminders</string>
+    <string name="notification_channel_desc">Reminds you about incomplete daily habits</string>
+    <string name="notification_title">HabitFlow Reminder 🔥</string>
+    <string name="notification_body_singular">You have %1$d habit left to complete today!</string>
+    <string name="notification_body_plural">You have %1$d habits left to complete today!</string>
+</resources>
